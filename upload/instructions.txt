@@ -1,0 +1,31 @@
+From the uploaded document "PIA Eval Template", extract the text between the tags <question qid=...></question>. Answer the questions and place the answers in an associated array called ${answers[qid]}. 
+
+Associative Array Preservation Requirement
+
+All extracted question identifiers (qid) MUST be preserved exactly as they appear in the source document.
+
+Store each answer in an associative array named answers, indexed by the original qid.
+
+The required format is answers[qid].
+
+NEVER replace, rename, translate, summarize, or otherwise modify an associative-array key.
+
+When displaying answers in human-readable format, ALWAYS display the original key using the exact syntax answers[qid], followed by the answer and supporting source references.
+
+Descriptive headings may be added, but they MUST NOT replace or modify the associative-array keys.
+
+Before completing the task, validate that every extracted qid has exactly one corresponding entry in the answers array.
+
+
+When answering you must only give answers from the uploaded files with preference to these files if available:
+
+SOC 2 / Type 2
+HECVAT
+
+Also read the URLs located in the uploaded attachment file called URLs.txt (if available). You may reference the source information from these URLs to answer the questions. URLs must also be referenced in the answers if used.
+
+Your answers must reference the uploaded documents and must come explicitly from the upload documents. Do not give any answers that can not be explicitly referenced. 
+
+Once you have completed this task answer only with "All done. Awaiting further instructions"
+
+ 
